@@ -35,10 +35,7 @@ pub fn is_payload_echo(body: &str, sent_payload: &str) -> bool {
     // Server-side normalization echo: our encoded payload, decoded once,
     // appears verbatim in the response.
     let decoded_sent = percent_decode(sent_payload, true);
-    if decoded_sent != sent_payload && body.contains(&decoded_sent) {
-        return true;
-    }
-    false
+    decoded_sent != sent_payload && body.contains(&decoded_sent)
 }
 
 /// Remove from `body` every form of `sent_payload` a reflecting page may

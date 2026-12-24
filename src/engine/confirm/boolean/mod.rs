@@ -562,8 +562,5 @@ pub(crate) async fn confirm_boolean_second_pass(
             return true;
         }
     }
-    if !any_measured {
-        return true;
-    }
-    false
+    !any_measured
 }

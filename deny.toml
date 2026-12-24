@@ -73,6 +73,7 @@ ignore = [
     { id = "RUSTSEC-2024-0370", reason = "proc-macro-error is unmaintained (transitive via tabled_derive); no safe upgrade available; macro-only, no runtime impact" },
     { id = "RUSTSEC-2025-0057", reason = "fxhash unmaintained (transitive); no safe upgrade; low risk" },
     { id = "RUSTSEC-2025-0119", reason = "number_prefix unmaintained (transitive via indicatif); no safe upgrade" },
+    { id = "RUSTSEC-2026-0543", reason = "chrono is unmaintained (direct dependency, all versions); no fixed release exists. Migrating to jiff/time changes serialized timestamps and is a maintainer decision; ignore until then" },
 ]
 # If this is true, then cargo deny will use the git executable to fetch advisory database.
 # If this is false, then it uses a built-in git library.
